@@ -1,0 +1,7 @@
+{
+  "appId": "com.tatlidil.halfturn",
+  "appName": "Halfturn",
+  "webDir": "dist",
+  "backgroundColor": "#f3eee4",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "limitsNavigationsToAppBoundDomains": false }
+}
